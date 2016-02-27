@@ -9,3 +9,6 @@ Inheritance tree:
     * UltimateRectangle
         * UltimateCircle
         * UltimatePolygon
+
+Image:
+![](UltimateROIEditor/WikiStuff/rect.jpg)
