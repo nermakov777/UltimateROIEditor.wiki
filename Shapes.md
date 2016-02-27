@@ -6,9 +6,16 @@ Inheritance tree:
 * UltimateShape
     * UltimatePoint
     * UltimateLine
+        * UltimateArrow
     * UltimateRectangle
         * UltimateCircle
+        * UltimateParallel
+        * UltimateRomb
+        * UltimateTrapecia
+        * UltimateTriangle2Side
+        * UltimateTriangleRectangular
         * UltimatePolygon
+            * UltimateGoodPolygon
 
 Image:
 
