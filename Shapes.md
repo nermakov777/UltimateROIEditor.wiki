@@ -4,7 +4,7 @@
 UltimateShape class is base abstract class for all other geometry objects (shapes) in project.  
 Inheritance tree:
 * UltimateShape
-* * UltimatePoint
+    * UltimatePoint
 * * UltimateLine
 * * UltimateRectangle
 * * * UltimateCircle
