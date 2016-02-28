@@ -20,4 +20,4 @@ Inheritance tree:
 Image:
 
 
-![](https://github.com/nermakov777/UltimateROIEditor/blob/testdevelop/WikiStuff/rect.jpg)
+![](https://github.com/nermakov777/UltimateROIEditor/blob/master/WikiStuff/rect.jpg)
